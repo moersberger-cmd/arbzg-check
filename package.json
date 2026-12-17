@@ -1,0 +1,41 @@
+{
+  "name": "arbzg-check",
+  "version": "1.0.0",
+  "description": "Zero-dependency German Working Time Act (ArbZG & JArbSchG) checker for shifts, breaks, and rest periods (Python & JS/ESM).",
+  "type": "module",
+  "main": "./arbzg-check.mjs",
+  "exports": {
+    ".": "./arbzg-check.mjs"
+  },
+  "files": [
+    "arbzg-check.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test tests/*.mjs"
+  },
+  "keywords": [
+    "arbzg",
+    "jarbschg",
+    "arbeitszeit",
+    "schichtplan",
+    "dienstplan",
+    "ruhezeit",
+    "germany",
+    "labor-law"
+  ],
+  "author": "Marvin Mörsberger (MoersbergerIT) <kontakt@moersbergerit.de> (https://www.moersbergerit.de/)",
+  "license": "MIT",
+  "homepage": "https://dienstplanheld.moersbergerit.de/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moersberger-cmd/arbzg-check.git"
+  },
+  "bugs": {
+    "url": "https://github.com/moersberger-cmd/arbzg-check/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
